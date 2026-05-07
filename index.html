@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healing Spa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f7f4ef;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0,0,0,0.6);
+      color: white;
+      padding: 20px 40px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #d4b483;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1400&auto=format&fit=crop') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-content {
+      background: rgba(0,0,0,0.5);
+      padding: 40px;
+      border-radius: 20px;
+    }
+
+    .hero h2 {
+      font-size: 52px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: #d4b483;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #b8935f;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 38px;
+      color: #6b4f3b;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      color: #6b4f3b;
+    }
+
+    .price-table {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .price-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 0;
+      border-bottom: 1px solid #ddd;
+      font-size: 18px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #2d2d2d;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 36px;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>Healing Spa</h1>
+      <ul>
+        <li><a href="#about">소개</a></li>
+        <li><a href="#services">서비스</a></li>
+        <li><a href="#pricing">가격</a></li>
+        <li><a href="#contact">예약</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>손재현의 마사지샵</h2>
+      <p>편안함과 휴식을 위한 인증된 마사지 샵</p>
+      <a href="#contact" class="btn">지금 예약하기</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">샵 소개</h2>
+    <p style="text-align:center; max-width:800px; margin:auto; font-size:18px;">
+      손재현의 마사지샵은 고객님의 몸과 마음의 피로를 풀어드리는 프리미엄 마사지 공간입니다.
+      아늑한 분위기와 전문 테라피스트의 케어로 최고의 휴식을 경험해보세요.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">마사지 코스</h2>
+
+    <div class="services">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1200&auto=format&fit=crop" alt="아로마 마사지">
+        <div class="card-content">
+          <h3>두피 마사지</h3>
+          <p>향기로운 오일과 함께 깊은 릴렉스를 제공합니다.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?q=80&w=1200&auto=format&fit=crop" alt="타이 마사지">
+        <div class="card-content">
+          <h3>전신 마사지</h3>
+          <p>몸의 긴장을 풀고 유연성을 높여주는 전통 마사지.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?q=80&w=1200&auto=format&fit=crop" alt="풋 마사지">
+        <div class="card-content">
+          <h3>풋 마사지</h3>
+          <p>하루의 피로를 풀어주는 발 집중 케어.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2 class="section-title">가격 안내</h2>
+
+    <div class="price-table">
+      <div class="price-item">
+        <span>두피 마사지 (60분)</span>
+        <span>80,000원</span>
+      </div>
+
+      <div class="price-item">
+        <span>전신 마사지 (90분)</span>
+        <span>120,000원</span>
+      </div>
+
+      <div class="price-item">
+        <span>풋 마사지 (40분)</span>
+        <span>50,000원</span>
+      </div>
+
+      <div class="price-item">
+        <span>VIP 스페셜 코스 (120분)</span>
+        <span>180,000원</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">예약 및 문의</h2>
+
+    <p style="font-size:20px; margin-bottom:20px;">
+      전화: 010-4998-4664
+    </p>
+
+    <p style="font-size:20px; margin-bottom:30px;">
+      전화로 예약 가능
+    </p>
+
+    <a href="#" class="btn">전화로 예약하기</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Healing Spa. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
